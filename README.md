@@ -20,7 +20,8 @@ My main areas of interest are Machine Learning, Cybersecurity and Game Developme
   `Python` · `Machine Learning` · `NLP / Sentiment Analysis`
 
   
-
+[![Email](https://img.shields.io/badge/Email-vikram.ganesh.dev%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vikram.ganesh.dev@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vikram%20Ganesh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikram-ganesh-6727b725a/)
 
 
   

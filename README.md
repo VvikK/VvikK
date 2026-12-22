@@ -7,7 +7,12 @@ My main areas of interest are Machine Learning, Cybersecurity and Game Developme
 
 * **[TinyVault](https://github.com/VvikK/TinyVault)** — Local-first Windows desktop application that encrypts sensitive files into standalone, self-decrypting HTML vaults and `.lock` files.  
   `Python` · `AES-256-GCM` · `PBKDF2` · `Web Crypto API` · `CustomTkinter`
+  
+* **Rudimentary Descent** *(Private Repo — Capstone Project)* — Match-3 roguelike game featuring object-oriented enemy/boss architectures and utility-driven enemy AI behavior.  
+  `GameMaker Language (GML)` · `Git` · `Systems Design`
 
+
+  
 <!--
 **VvikK/VvikK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

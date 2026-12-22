@@ -23,7 +23,16 @@ My main areas of interest are Machine Learning, Cybersecurity and Game Developme
 * **BSC** *(Academic Research — Private Repo)* — Collaborative research project with a UofT professor focused on AI-driven sentiment analysis.  
   `Python` · `Machine Learning` · `NLP / Sentiment Analysis`
 
+---
 
+### Technical Stack
+
+| Category | Technologies & Focus |
+| :--- | :--- |
+| **Languages** | Python, C/C++, JavaScript, SQL, MATLAB, LaTeX, GML |
+| **ML & Data** | PyTorch, OpenCV, Pydantic, NumPy, Pandas |
+| **Tools & Systems** | Git, GitHub, Conda, SQLite, Linux / Windows |
+| **Core Domains** | Cryptography, Cybersecurity, Machine Learning, Game Development |
 
 
   

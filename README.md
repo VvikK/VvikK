@@ -1,7 +1,8 @@
 ## Hi, I'm Vikram.
 
 **Computer Science (Minor in Economics) @ McMaster University**
-My main areas of interest are Machine Learning, Cybersecurity and Game Development.
+
+My main areas of interest are Machine Learning, Cybersecurity and Game Development. Outside of code, I serve as a musician in the Canadian Armed Forces Primary Reserve, and enjoy playing and writing music.
 
 ### Featured Projects
 

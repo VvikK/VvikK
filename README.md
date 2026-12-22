@@ -1,4 +1,11 @@
-## Hi there 👋
+## Hi, I'm Vikram.
+
+**Computer Science (Minor in Economics) @ McMaster University**
+
+### Featured Projects
+
+* **[TinyVault](https://github.com/VvikK/TinyVault)** — Local-first Windows desktop application that encrypts sensitive files into standalone, self-decrypting HTML vaults and `.lock` files.  
+  `Python` · `AES-256-GCM` · `PBKDF2` · `Web Crypto API` · `CustomTkinter`
 
 <!--
 **VvikK/VvikK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

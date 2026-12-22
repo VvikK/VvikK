@@ -1,6 +1,7 @@
 ## Hi, I'm Vikram.
 
 **Computer Science (Minor in Economics) @ McMaster University**
+My main areas of interest are Machine Learning, Cybersecurity and Game Development.
 
 ### Featured Projects
 

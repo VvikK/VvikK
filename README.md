@@ -10,17 +10,17 @@ My main areas of interest are Machine Learning, Cybersecurity and Game Developme
 
 ### Featured Projects
 
-* **[TinyVault](https://github.com/VvikK/TinyVault)** — Local-first Windows desktop application that encrypts sensitive files into standalone, self-decrypting HTML vaults and `.lock` files.  
+* **[TinyVault](https://github.com/VvikK/TinyVault)** Local-first Windows desktop application that encrypts sensitive files into standalone, self-decrypting HTML vaults and `.lock` files.  
   `Python` · `AES-256-GCM` · `PBKDF2` · `Web Crypto API` · `CustomTkinter`
 
 
 
 ### Research and Coursework
 
-* **Rudimentary Descent** *(Private Repo — Capstone Project)* — Match-3 roguelike game featuring object-oriented enemy/boss architectures and utility-driven enemy AI behavior.  
+* **Rudimentary Descent** *(Capstone Project)* Match-3 roguelike game featuring object-oriented enemy/boss architectures and utility-driven enemy AI behavior.  
 `GameMaker Language (GML)` · `Git` · `Systems Design`
 
-* **BSC** *(Academic Research — Private Repo)* — Collaborative research project with a UofT professor focused on AI-driven sentiment analysis.  
+* **BSC** *(Academic Research)* Collaborative research project with a UofT professor focused on AI-driven sentiment analysis.  
   `Python` · `Machine Learning` · `NLP / Sentiment Analysis`
 
 ---

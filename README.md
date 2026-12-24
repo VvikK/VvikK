@@ -15,14 +15,13 @@ My main areas of interest are Machine Learning, Cybersecurity and Game Developme
 
 
 
-### Research and Coursework
-
-* **Rudimentary Descent** *(Capstone Project)* Match-3 roguelike game featuring object-oriented enemy/boss architectures and utility-driven enemy AI behavior.  
-`GameMaker Language (GML)` · `Git` · `Systems Design`
-
+### Research
 * **BSC** *(Academic Research)* Collaborative research project with a UofT professor focused on AI-driven sentiment analysis.  
   `Python` · `Machine Learning` · `NLP / Sentiment Analysis`
 
+### Coursework
+* **Rudimentary Descent** *(Capstone Project)* Match-3 roguelike game featuring object-oriented enemy/boss architectures and utility-driven enemy AI behavior.  
+`GameMaker Language (GML)` · `Git` · `Systems Design`
 ---
 
 ### Technical Stack

@@ -8,20 +8,20 @@ My main areas of interest are Machine Learning, Cybersecurity and Game Developme
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vikram%20Ganesh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikram-ganesh-6727b725a/)
 
 
-## Featured 
+### Featured 
 
-### Projects
+#### Projects
 
 * **[TinyVault](https://github.com/VvikK/TinyVault)** Local-first Windows desktop application that encrypts sensitive files into standalone, self-decrypting HTML vaults and `.lock` files.  
   `Python` · `AES-256-GCM` · `PBKDF2` · `Web Crypto API` · `CustomTkinter`
 
 
 
-### Research
+#### Research
 * **BSC** *(Academic Research)* Collaborative research project with a UofT professor focused on AI-driven sentiment analysis.  
   `Python` · `Machine Learning` · `NLP / Sentiment Analysis`
 
-### Coursework
+#### Coursework
 * **Rudimentary Descent** *(Capstone Project)* Match-3 roguelike game featuring object-oriented enemy/boss architectures and utility-driven enemy AI behavior.  
 `GameMaker Language (GML)` · `Git` · `Systems Design`
 ---
